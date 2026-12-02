@@ -25,7 +25,9 @@ require('lazy').setup({
   require 'kickstart.plugins.go',
 
   require 'kickstart.plugins.git-blame',
-  --
+
+  require 'kickstart.plugins.codediff',
+
   -- require 'kickstart.plugins.indent_line',
   -- require 'kickstart.plugins.lint',
   -- require 'kickstart.plugins.autopairs',
@@ -39,10 +41,6 @@ require('lazy').setup({
         enabled = false,
       },
     },
-  },
-  {
-    'esmuellert/codediff.nvim',
-    cmd = 'CodeDiff',
   },
   --  Uncomment the following line and add your plugins to `lua/custom/plugins/*.lua` to get going.
   -- { import = 'custom.plugins' },

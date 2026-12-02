@@ -6,6 +6,11 @@ return {
     opts = {},
     config = function()
       require('oil').setup {
+        default_file_explorer = true,
+        view_options = {
+          -- Show files and directories that start with "."
+          show_hidden = true,
+        },
         keymaps = {
           ['g\\'] = { 'actions.cd', opts = { scope = 'tab' }, mode = 'n', nowait = true },
         },

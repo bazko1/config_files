@@ -13,8 +13,10 @@ export CONFIG_DIR
 export PATH="$PATH:/usr/local/go/bin:$HOME/go/bin:/opt/nvim-linux64/bin:$HOME/.cargo/bin:$HOME/.scripts:$HOME/bin"
 export EDITOR=nvim
 export VISUAL=nvim
-export BASH_ENV="~/.bash_aliases"
+export BASH_ENV="$HOME/.bash_aliases"
+export MANPAGER='nvim +Man!'
 export GTK_THEME=Adwaita:dark
+export ENABLE_LSP_TOOL=1
 
 BASH_SECRETS_ENV="./bash_secrets.sh"
 

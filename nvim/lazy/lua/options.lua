@@ -65,5 +65,9 @@ vim.opt.guicursor = ''
 -- disable swapfile
 vim.opt.swapfile = false
 
--- enable .exrc
--- vim.opt.exrc = true
+-- Treat .mdx files as markdown
+vim.filetype.add {
+  extension = {
+    mdx = 'markdown',
+  },
+}
